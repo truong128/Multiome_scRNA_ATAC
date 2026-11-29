@@ -58,14 +58,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
 | [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | [truong128/chromVAR](https://github.com/truong128/chromVAR) | VERIFIED | ADDED |
-| [loosolab/TOBIAS](https://github.com/loosolab/TOBIAS) | [truong128/TOBIAS](https://github.com/truong128/TOBIAS) | EXISTING | PENDING |
-| [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | [truong128/reg-gen](https://github.com/truong128/reg-gen) | VERIFIED | PENDING |
+| [loosolab/TOBIAS](https://github.com/loosolab/TOBIAS) | [truong128/TOBIAS](https://github.com/truong128/TOBIAS) | EXISTING | ADDED |
+| [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | [truong128/reg-gen](https://github.com/truong128/reg-gen) | VERIFIED | ADDED |
 
 ## Regulatory networks
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | [truong128/scenicplus](https://github.com/truong128/scenicplus) | VERIFIED | PENDING |
+| [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | [truong128/scenicplus](https://github.com/truong128/scenicplus) | VERIFIED | ADDED |
 | [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | [truong128/FigR](https://github.com/truong128/FigR) | VERIFIED | PENDING |
 | [quadbio/Pando](https://github.com/quadbio/Pando) | [truong128/Pando](https://github.com/truong128/Pando) | VERIFIED | PENDING |
 | [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | [truong128/CellOracle](https://github.com/truong128/CellOracle) | VERIFIED | PENDING |
@@ -79,9 +79,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | [truong128/GLUE](https://github.com/truong128/GLUE) | VERIFIED | PENDING |
 | [epurdom/cobolt](https://github.com/epurdom/cobolt) | [truong128/cobolt](https://github.com/truong128/cobolt) | VERIFIED | PENDING |
 | [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | [truong128/MOFA2](https://github.com/truong128/MOFA2) | VERIFIED | PENDING |
-| [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | Pending | PENDING | PENDING |
-| [wukevin/babel](https://github.com/wukevin/babel) | Pending | PENDING | PENDING |
-| [scverse/anndata](https://github.com/scverse/anndata) | Pending | PENDING | PENDING |
+| [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | [truong128/mofapy2](https://github.com/truong128/mofapy2) | VERIFIED | PENDING |
+| [wukevin/babel](https://github.com/wukevin/babel) | [truong128/babel](https://github.com/truong128/babel) | VERIFIED | PENDING |
+| [scverse/anndata](https://github.com/scverse/anndata) | [truong128/anndata](https://github.com/truong128/anndata) | VERIFIED | PENDING |
 
 ## Deep learning
 
