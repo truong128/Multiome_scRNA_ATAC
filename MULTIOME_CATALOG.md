@@ -77,9 +77,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [scverse/muon](https://github.com/scverse/muon) | [truong128/muon](https://github.com/truong128/muon) | EXISTING | ADDED |
 | [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | [truong128/scvi-tools](https://github.com/truong128/scvi-tools) | VERIFIED | ADDED |
 | [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | [truong128/GLUE](https://github.com/truong128/GLUE) | VERIFIED | ADDED |
-| [epurdom/cobolt](https://github.com/epurdom/cobolt) | [truong128/cobolt](https://github.com/truong128/cobolt) | VERIFIED | PENDING |
-| [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | [truong128/MOFA2](https://github.com/truong128/MOFA2) | VERIFIED | PENDING |
-| [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | [truong128/mofapy2](https://github.com/truong128/mofapy2) | VERIFIED | PENDING |
+| [epurdom/cobolt](https://github.com/epurdom/cobolt) | [truong128/cobolt](https://github.com/truong128/cobolt) | VERIFIED | ADDED |
+| [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | [truong128/MOFA2](https://github.com/truong128/MOFA2) | VERIFIED | ADDED |
+| [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | [truong128/mofapy2](https://github.com/truong128/mofapy2) | VERIFIED | ADDED |
 | [wukevin/babel](https://github.com/wukevin/babel) | [truong128/babel](https://github.com/truong128/babel) | VERIFIED | PENDING |
 | [scverse/anndata](https://github.com/scverse/anndata) | [truong128/anndata](https://github.com/truong128/anndata) | VERIFIED | PENDING |
 
@@ -103,9 +103,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3) | Pending | PENDING | PENDING |
-| [kstreet13/slingshot](https://github.com/kstreet13/slingshot) | Pending | PENDING | PENDING |
-| [theislab/scvelo](https://github.com/theislab/scvelo) | Pending | PENDING | PENDING |
+| [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3) | [truong128/monocle3](https://github.com/truong128/monocle3) | VERIFIED | PENDING |
+| [kstreet13/slingshot](https://github.com/kstreet13/slingshot) | [truong128/slingshot](https://github.com/truong128/slingshot) | VERIFIED | PENDING |
+| [theislab/scvelo](https://github.com/theislab/scvelo) | [truong128/scvelo](https://github.com/truong128/scvelo) | VERIFIED | PENDING |
 
 ## Workflow
 
