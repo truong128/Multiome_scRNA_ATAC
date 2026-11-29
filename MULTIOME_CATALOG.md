@@ -50,14 +50,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [thelovelab/DESeq2](https://github.com/thelovelab/DESeq2) | [truong128/DESeq2](https://github.com/truong128/DESeq2) | VERIFIED | PENDING |
-| [bioc/edgeR](https://github.com/bioc/edgeR) | [truong128/edgeR](https://github.com/truong128/edgeR) | VERIFIED | PENDING |
+| [thelovelab/DESeq2](https://github.com/thelovelab/DESeq2) | [truong128/DESeq2](https://github.com/truong128/DESeq2) | VERIFIED | ADDED |
+| [bioc/edgeR](https://github.com/bioc/edgeR) | [truong128/edgeR](https://github.com/truong128/edgeR) | VERIFIED | ADDED |
 
 ## Motifs and footprinting
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | [truong128/chromVAR](https://github.com/truong128/chromVAR) | VERIFIED | PENDING |
+| [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | [truong128/chromVAR](https://github.com/truong128/chromVAR) | VERIFIED | ADDED |
 | [loosolab/TOBIAS](https://github.com/loosolab/TOBIAS) | [truong128/TOBIAS](https://github.com/truong128/TOBIAS) | EXISTING | PENDING |
 | [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | [truong128/reg-gen](https://github.com/truong128/reg-gen) | VERIFIED | PENDING |
 
@@ -76,9 +76,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 |---|---|---|---|
 | [scverse/muon](https://github.com/scverse/muon) | [truong128/muon](https://github.com/truong128/muon) | EXISTING | PENDING |
 | [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | [truong128/scvi-tools](https://github.com/truong128/scvi-tools) | VERIFIED | PENDING |
-| [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | Pending | PENDING | PENDING |
-| [epurdom/cobolt](https://github.com/epurdom/cobolt) | Pending | PENDING | PENDING |
-| [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | Pending | PENDING | PENDING |
+| [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | [truong128/GLUE](https://github.com/truong128/GLUE) | VERIFIED | PENDING |
+| [epurdom/cobolt](https://github.com/epurdom/cobolt) | [truong128/cobolt](https://github.com/truong128/cobolt) | VERIFIED | PENDING |
+| [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | [truong128/MOFA2](https://github.com/truong128/MOFA2) | VERIFIED | PENDING |
 | [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | Pending | PENDING | PENDING |
 | [wukevin/babel](https://github.com/wukevin/babel) | Pending | PENDING | PENDING |
 | [scverse/anndata](https://github.com/scverse/anndata) | Pending | PENDING | PENDING |
