@@ -39,9 +39,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 |---|---|---|---|
 | [stuart-lab/signac](https://github.com/stuart-lab/signac) | [truong128/signac](https://github.com/truong128/signac) | VERIFIED | ADDED |
 | [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | [truong128/ArchR](https://github.com/truong128/ArchR) | VERIFIED | ADDED |
-| [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | [truong128/GenomicRanges](https://github.com/truong128/GenomicRanges) | VERIFIED | PENDING |
-| [cran/Matrix](https://github.com/cran/Matrix) | [truong128/Matrix](https://github.com/truong128/Matrix) | VERIFIED | PENDING |
-| [macs3-project/MACS](https://github.com/macs3-project/MACS) | [truong128/MACS](https://github.com/truong128/MACS) | VERIFIED | PENDING |
+| [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | [truong128/GenomicRanges](https://github.com/truong128/GenomicRanges) | VERIFIED | ADDED |
+| [cran/Matrix](https://github.com/cran/Matrix) | [truong128/Matrix](https://github.com/truong128/Matrix) | VERIFIED | ADDED |
+| [macs3-project/MACS](https://github.com/macs3-project/MACS) | [truong128/MACS](https://github.com/truong128/MACS) | VERIFIED | ADDED |
 | [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | [truong128/SnapATAC2](https://github.com/truong128/SnapATAC2) | VERIFIED | PENDING |
 | [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | [truong128/AMULET](https://github.com/truong128/AMULET) | VERIFIED | PENDING |
 | [igvteam/igv](https://github.com/igvteam/igv) | [truong128/igv](https://github.com/truong128/igv) | VERIFIED | PENDING |
@@ -59,14 +59,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 |---|---|---|---|
 | [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | [truong128/chromVAR](https://github.com/truong128/chromVAR) | VERIFIED | PENDING |
 | [loosolab/TOBIAS](https://github.com/loosolab/TOBIAS) | [truong128/TOBIAS](https://github.com/truong128/TOBIAS) | EXISTING | PENDING |
-| [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | Pending | PENDING | PENDING |
+| [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | [truong128/reg-gen](https://github.com/truong128/reg-gen) | VERIFIED | PENDING |
 
 ## Regulatory networks
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | Pending | PENDING | PENDING |
-| [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | Pending | PENDING | PENDING |
+| [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | [truong128/scenicplus](https://github.com/truong128/scenicplus) | VERIFIED | PENDING |
+| [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | [truong128/FigR](https://github.com/truong128/FigR) | VERIFIED | PENDING |
 | [quadbio/Pando](https://github.com/quadbio/Pando) | Pending | PENDING | PENDING |
 | [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | Pending | PENDING | PENDING |
 
