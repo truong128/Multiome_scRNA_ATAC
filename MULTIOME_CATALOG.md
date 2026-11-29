@@ -22,23 +22,23 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [satijalab/azimuth](https://github.com/satijalab/azimuth) | [truong128/azimuth](https://github.com/truong128/azimuth) | VERIFIED | PENDING |
-| [satijalab/seurat](https://github.com/satijalab/seurat) | [truong128/Seurat_V5](https://github.com/truong128/Seurat_V5) | EXISTING | PENDING |
-| [scverse/scanpy](https://github.com/scverse/scanpy) | [truong128/scanpy](https://github.com/truong128/scanpy) | VERIFIED | PENDING |
+| [satijalab/azimuth](https://github.com/satijalab/azimuth) | [truong128/azimuth](https://github.com/truong128/azimuth) | VERIFIED | ADDED |
+| [satijalab/seurat](https://github.com/satijalab/seurat) | [truong128/Seurat_V5](https://github.com/truong128/Seurat_V5) | EXISTING | ALREADY_ADDED |
+| [scverse/scanpy](https://github.com/scverse/scanpy) | [truong128/scanpy](https://github.com/truong128/scanpy) | VERIFIED | ADDED |
 | [satijalab/sctransform](https://github.com/satijalab/sctransform) | [truong128/sctransform](https://github.com/truong128/sctransform) | VERIFIED | PENDING |
 | [swolock/scrublet](https://github.com/swolock/scrublet) | [truong128/scrublet](https://github.com/truong128/scrublet) | VERIFIED | PENDING |
 | [plger/scDblFinder](https://github.com/plger/scDblFinder) | [truong128/scDblFinder](https://github.com/truong128/scDblFinder) | VERIFIED | PENDING |
 | [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | [truong128/SoupX](https://github.com/truong128/SoupX) | VERIFIED | PENDING |
 | [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | [truong128/CellBender](https://github.com/truong128/CellBender) | VERIFIED | PENDING |
 | [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | [truong128/harmony](https://github.com/truong128/harmony) | VERIFIED | PENDING |
-| [scverse/mudata](https://github.com/scverse/mudata) | Pending | PENDING | PENDING |
+| [scverse/mudata](https://github.com/scverse/mudata) | [truong128/mudata](https://github.com/truong128/mudata) | VERIFIED | PENDING |
 
 ## ATAC and genomic infrastructure
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [stuart-lab/signac](https://github.com/stuart-lab/signac) | Pending | PENDING | PENDING |
-| [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | Pending | PENDING | PENDING |
+| [stuart-lab/signac](https://github.com/stuart-lab/signac) | [truong128/signac](https://github.com/truong128/signac) | VERIFIED | PENDING |
+| [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | [truong128/ArchR](https://github.com/truong128/ArchR) | VERIFIED | PENDING |
 | [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | Pending | PENDING | PENDING |
 | [cran/Matrix](https://github.com/cran/Matrix) | Pending | PENDING | PENDING |
 | [macs3-project/MACS](https://github.com/macs3-project/MACS) | Pending | PENDING | PENDING |
