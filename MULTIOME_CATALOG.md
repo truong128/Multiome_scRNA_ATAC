@@ -80,14 +80,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [epurdom/cobolt](https://github.com/epurdom/cobolt) | [truong128/cobolt](https://github.com/truong128/cobolt) | VERIFIED | ADDED |
 | [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | [truong128/MOFA2](https://github.com/truong128/MOFA2) | VERIFIED | ADDED |
 | [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | [truong128/mofapy2](https://github.com/truong128/mofapy2) | VERIFIED | ADDED |
-| [wukevin/babel](https://github.com/wukevin/babel) | [truong128/babel](https://github.com/truong128/babel) | VERIFIED | PENDING |
-| [scverse/anndata](https://github.com/scverse/anndata) | [truong128/anndata](https://github.com/truong128/anndata) | VERIFIED | PENDING |
+| [wukevin/babel](https://github.com/wukevin/babel) | [truong128/babel](https://github.com/truong128/babel) | VERIFIED | ADDED |
+| [scverse/anndata](https://github.com/scverse/anndata) | [truong128/anndata](https://github.com/truong128/anndata) | VERIFIED | ADDED |
 
 ## Deep learning
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | [truong128/scGPT](https://github.com/truong128/scGPT) | VERIFIED | PENDING |
+| [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | [truong128/scGPT](https://github.com/truong128/scGPT) | VERIFIED | ADDED |
 | [calico/scBasset](https://github.com/calico/scBasset) | [truong128/scBasset](https://github.com/truong128/scBasset) | VERIFIED | PENDING |
 | [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | [truong128/chrombpnet](https://github.com/truong128/chrombpnet) | VERIFIED | PENDING |
 | [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | [truong128/deepmind-research](https://github.com/truong128/deepmind-research) | VERIFIED | PENDING |
@@ -111,4 +111,4 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | Pending | PENDING | PENDING |
+| [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | [truong128/nextflow](https://github.com/truong128/nextflow) | VERIFIED | PENDING |
