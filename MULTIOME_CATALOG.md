@@ -42,9 +42,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | [truong128/GenomicRanges](https://github.com/truong128/GenomicRanges) | VERIFIED | ADDED |
 | [cran/Matrix](https://github.com/cran/Matrix) | [truong128/Matrix](https://github.com/truong128/Matrix) | VERIFIED | ADDED |
 | [macs3-project/MACS](https://github.com/macs3-project/MACS) | [truong128/MACS](https://github.com/truong128/MACS) | VERIFIED | ADDED |
-| [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | [truong128/SnapATAC2](https://github.com/truong128/SnapATAC2) | VERIFIED | PENDING |
-| [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | [truong128/AMULET](https://github.com/truong128/AMULET) | VERIFIED | PENDING |
-| [igvteam/igv](https://github.com/igvteam/igv) | [truong128/igv](https://github.com/truong128/igv) | VERIFIED | PENDING |
+| [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | [truong128/SnapATAC2](https://github.com/truong128/SnapATAC2) | VERIFIED | ADDED |
+| [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | [truong128/AMULET](https://github.com/truong128/AMULET) | VERIFIED | ADDED |
+| [igvteam/igv](https://github.com/igvteam/igv) | [truong128/igv](https://github.com/truong128/igv) | VERIFIED | ADDED |
 
 ## Differential analysis
 
@@ -67,15 +67,15 @@ Complete tool catalog. Pending entries are not confirmed forks.
 |---|---|---|---|
 | [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | [truong128/scenicplus](https://github.com/truong128/scenicplus) | VERIFIED | PENDING |
 | [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | [truong128/FigR](https://github.com/truong128/FigR) | VERIFIED | PENDING |
-| [quadbio/Pando](https://github.com/quadbio/Pando) | Pending | PENDING | PENDING |
-| [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | Pending | PENDING | PENDING |
+| [quadbio/Pando](https://github.com/quadbio/Pando) | [truong128/Pando](https://github.com/truong128/Pando) | VERIFIED | PENDING |
+| [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | [truong128/CellOracle](https://github.com/truong128/CellOracle) | VERIFIED | PENDING |
 
 ## Multiome integration
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
 | [scverse/muon](https://github.com/scverse/muon) | [truong128/muon](https://github.com/truong128/muon) | EXISTING | PENDING |
-| [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | Pending | PENDING | PENDING |
+| [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | [truong128/scvi-tools](https://github.com/truong128/scvi-tools) | VERIFIED | PENDING |
 | [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | Pending | PENDING | PENDING |
 | [epurdom/cobolt](https://github.com/epurdom/cobolt) | Pending | PENDING | PENDING |
 | [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | Pending | PENDING | PENDING |
