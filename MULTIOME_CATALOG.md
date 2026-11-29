@@ -66,9 +66,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
 | [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | [truong128/scenicplus](https://github.com/truong128/scenicplus) | VERIFIED | ADDED |
-| [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | [truong128/FigR](https://github.com/truong128/FigR) | VERIFIED | PENDING |
-| [quadbio/Pando](https://github.com/quadbio/Pando) | [truong128/Pando](https://github.com/truong128/Pando) | VERIFIED | PENDING |
-| [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | [truong128/CellOracle](https://github.com/truong128/CellOracle) | VERIFIED | PENDING |
+| [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | [truong128/FigR](https://github.com/truong128/FigR) | VERIFIED | ADDED |
+| [quadbio/Pando](https://github.com/quadbio/Pando) | [truong128/Pando](https://github.com/truong128/Pando) | VERIFIED | ADDED |
+| [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | [truong128/CellOracle](https://github.com/truong128/CellOracle) | VERIFIED | ADDED |
 
 ## Multiome integration
 
@@ -87,9 +87,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | Pending | PENDING | PENDING |
-| [calico/scBasset](https://github.com/calico/scBasset) | Pending | PENDING | PENDING |
-| [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | Pending | PENDING | PENDING |
+| [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | [truong128/scGPT](https://github.com/truong128/scGPT) | VERIFIED | PENDING |
+| [calico/scBasset](https://github.com/calico/scBasset) | [truong128/scBasset](https://github.com/truong128/scBasset) | VERIFIED | PENDING |
+| [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | [truong128/chrombpnet](https://github.com/truong128/chrombpnet) | VERIFIED | PENDING |
 | [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | Pending | PENDING | PENDING |
 
 ## Quality control
