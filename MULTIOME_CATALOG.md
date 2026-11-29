@@ -96,14 +96,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [s-andrews/FastQC](https://github.com/s-andrews/FastQC) | [truong128/FastQC](https://github.com/truong128/FastQC) | VERIFIED | PENDING |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [truong128/MultiQC](https://github.com/truong128/MultiQC) | VERIFIED | PENDING |
+| [s-andrews/FastQC](https://github.com/s-andrews/FastQC) | [truong128/FastQC](https://github.com/truong128/FastQC) | VERIFIED | ADDED |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [truong128/MultiQC](https://github.com/truong128/MultiQC) | VERIFIED | ADDED |
 
 ## Trajectory
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3) | [truong128/monocle3](https://github.com/truong128/monocle3) | VERIFIED | PENDING |
+| [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3) | [truong128/monocle3](https://github.com/truong128/monocle3) | VERIFIED | ADDED |
 | [kstreet13/slingshot](https://github.com/kstreet13/slingshot) | [truong128/slingshot](https://github.com/truong128/slingshot) | VERIFIED | PENDING |
 | [theislab/scvelo](https://github.com/theislab/scvelo) | [truong128/scvelo](https://github.com/truong128/scvelo) | VERIFIED | PENDING |
 
