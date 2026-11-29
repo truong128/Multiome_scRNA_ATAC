@@ -74,9 +74,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [scverse/muon](https://github.com/scverse/muon) | [truong128/muon](https://github.com/truong128/muon) | EXISTING | PENDING |
-| [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | [truong128/scvi-tools](https://github.com/truong128/scvi-tools) | VERIFIED | PENDING |
-| [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | [truong128/GLUE](https://github.com/truong128/GLUE) | VERIFIED | PENDING |
+| [scverse/muon](https://github.com/scverse/muon) | [truong128/muon](https://github.com/truong128/muon) | EXISTING | ADDED |
+| [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | [truong128/scvi-tools](https://github.com/truong128/scvi-tools) | VERIFIED | ADDED |
+| [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | [truong128/GLUE](https://github.com/truong128/GLUE) | VERIFIED | ADDED |
 | [epurdom/cobolt](https://github.com/epurdom/cobolt) | [truong128/cobolt](https://github.com/truong128/cobolt) | VERIFIED | PENDING |
 | [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | [truong128/MOFA2](https://github.com/truong128/MOFA2) | VERIFIED | PENDING |
 | [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | [truong128/mofapy2](https://github.com/truong128/mofapy2) | VERIFIED | PENDING |
@@ -90,14 +90,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | [truong128/scGPT](https://github.com/truong128/scGPT) | VERIFIED | PENDING |
 | [calico/scBasset](https://github.com/calico/scBasset) | [truong128/scBasset](https://github.com/truong128/scBasset) | VERIFIED | PENDING |
 | [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | [truong128/chrombpnet](https://github.com/truong128/chrombpnet) | VERIFIED | PENDING |
-| [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | Pending | PENDING | PENDING |
+| [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | [truong128/deepmind-research](https://github.com/truong128/deepmind-research) | VERIFIED | PENDING |
 
 ## Quality control
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [s-andrews/FastQC](https://github.com/s-andrews/FastQC) | Pending | PENDING | PENDING |
-| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | Pending | PENDING | PENDING |
+| [s-andrews/FastQC](https://github.com/s-andrews/FastQC) | [truong128/FastQC](https://github.com/truong128/FastQC) | VERIFIED | PENDING |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [truong128/MultiQC](https://github.com/truong128/MultiQC) | VERIFIED | PENDING |
 
 ## Trajectory
 
