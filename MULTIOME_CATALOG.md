@@ -25,9 +25,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [satijalab/azimuth](https://github.com/satijalab/azimuth) | [truong128/azimuth](https://github.com/truong128/azimuth) | VERIFIED | ADDED |
 | [satijalab/seurat](https://github.com/satijalab/seurat) | [truong128/Seurat_V5](https://github.com/truong128/Seurat_V5) | EXISTING | ALREADY_ADDED |
 | [scverse/scanpy](https://github.com/scverse/scanpy) | [truong128/scanpy](https://github.com/truong128/scanpy) | VERIFIED | ADDED |
-| [satijalab/sctransform](https://github.com/satijalab/sctransform) | [truong128/sctransform](https://github.com/truong128/sctransform) | VERIFIED | PENDING |
-| [swolock/scrublet](https://github.com/swolock/scrublet) | [truong128/scrublet](https://github.com/truong128/scrublet) | VERIFIED | PENDING |
-| [plger/scDblFinder](https://github.com/plger/scDblFinder) | [truong128/scDblFinder](https://github.com/truong128/scDblFinder) | VERIFIED | PENDING |
+| [satijalab/sctransform](https://github.com/satijalab/sctransform) | [truong128/sctransform](https://github.com/truong128/sctransform) | VERIFIED | ADDED |
+| [swolock/scrublet](https://github.com/swolock/scrublet) | [truong128/scrublet](https://github.com/truong128/scrublet) | VERIFIED | ADDED |
+| [plger/scDblFinder](https://github.com/plger/scDblFinder) | [truong128/scDblFinder](https://github.com/truong128/scDblFinder) | VERIFIED | ADDED |
 | [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | [truong128/SoupX](https://github.com/truong128/SoupX) | VERIFIED | PENDING |
 | [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | [truong128/CellBender](https://github.com/truong128/CellBender) | VERIFIED | PENDING |
 | [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | [truong128/harmony](https://github.com/truong128/harmony) | VERIFIED | PENDING |
@@ -39,9 +39,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 |---|---|---|---|
 | [stuart-lab/signac](https://github.com/stuart-lab/signac) | [truong128/signac](https://github.com/truong128/signac) | VERIFIED | PENDING |
 | [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | [truong128/ArchR](https://github.com/truong128/ArchR) | VERIFIED | PENDING |
-| [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | Pending | PENDING | PENDING |
-| [cran/Matrix](https://github.com/cran/Matrix) | Pending | PENDING | PENDING |
-| [macs3-project/MACS](https://github.com/macs3-project/MACS) | Pending | PENDING | PENDING |
+| [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | [truong128/GenomicRanges](https://github.com/truong128/GenomicRanges) | VERIFIED | PENDING |
+| [cran/Matrix](https://github.com/cran/Matrix) | [truong128/Matrix](https://github.com/truong128/Matrix) | VERIFIED | PENDING |
+| [macs3-project/MACS](https://github.com/macs3-project/MACS) | [truong128/MACS](https://github.com/truong128/MACS) | VERIFIED | PENDING |
 | [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | Pending | PENDING | PENDING |
 | [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | Pending | PENDING | PENDING |
 | [igvteam/igv](https://github.com/igvteam/igv) | Pending | PENDING | PENDING |
