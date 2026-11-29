@@ -1,0 +1,114 @@
+# Multiome_scRNA_ATAC
+
+Complete tool catalog. Pending entries are not confirmed forks.
+
+<!-- generated multiome catalog -->
+
+## Primary analysis and alignment
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [10XGenomics/cellranger](https://github.com/10XGenomics/cellranger) | [truong128/cellranger](https://github.com/truong128/cellranger) | EXISTING | PENDING |
+| [10XGenomics/cellranger-atac](https://github.com/10XGenomics/cellranger-atac) | [truong128/cellranger-atac](https://github.com/truong128/cellranger-atac) | EXISTING | PENDING |
+| [alexdobin/STAR](https://github.com/alexdobin/STAR) | [truong128/STAR](https://github.com/truong128/STAR) | EXISTING | PENDING |
+| [haowenz/chromap](https://github.com/haowenz/chromap) | [truong128/chromap](https://github.com/truong128/chromap) | EXISTING | PENDING |
+| [lh3/bwa](https://github.com/lh3/bwa) | [truong128/bwa](https://github.com/truong128/bwa) | EXISTING | PENDING |
+| [samtools/samtools](https://github.com/samtools/samtools) | [truong128/samtools](https://github.com/truong128/samtools) | EXISTING | PENDING |
+| [arq5x/bedtools2](https://github.com/arq5x/bedtools2) | [truong128/bedtools2](https://github.com/truong128/bedtools2) | EXISTING | PENDING |
+| [samtools/htslib](https://github.com/samtools/htslib) | [truong128/htslib](https://github.com/truong128/htslib) | EXISTING | PENDING |
+| [CGATOxford/UMI-tools](https://github.com/CGATOxford/UMI-tools) | Pending | PENDING | PENDING |
+
+## Single-cell RNA and annotation
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [satijalab/azimuth](https://github.com/satijalab/azimuth) | Pending | PENDING | PENDING |
+| [satijalab/seurat](https://github.com/satijalab/seurat) | [truong128/Seurat_V5](https://github.com/truong128/Seurat_V5) | EXISTING | PENDING |
+| [scverse/scanpy](https://github.com/scverse/scanpy) | Pending | PENDING | PENDING |
+| [satijalab/sctransform](https://github.com/satijalab/sctransform) | Pending | PENDING | PENDING |
+| [swolock/scrublet](https://github.com/swolock/scrublet) | Pending | PENDING | PENDING |
+| [plger/scDblFinder](https://github.com/plger/scDblFinder) | Pending | PENDING | PENDING |
+| [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | Pending | PENDING | PENDING |
+| [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | Pending | PENDING | PENDING |
+| [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | Pending | PENDING | PENDING |
+| [scverse/mudata](https://github.com/scverse/mudata) | Pending | PENDING | PENDING |
+
+## ATAC and genomic infrastructure
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [stuart-lab/signac](https://github.com/stuart-lab/signac) | Pending | PENDING | PENDING |
+| [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | Pending | PENDING | PENDING |
+| [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | Pending | PENDING | PENDING |
+| [cran/Matrix](https://github.com/cran/Matrix) | Pending | PENDING | PENDING |
+| [macs3-project/MACS](https://github.com/macs3-project/MACS) | Pending | PENDING | PENDING |
+| [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | Pending | PENDING | PENDING |
+| [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | Pending | PENDING | PENDING |
+| [igvteam/igv](https://github.com/igvteam/igv) | Pending | PENDING | PENDING |
+
+## Differential analysis
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [thelovelab/DESeq2](https://github.com/thelovelab/DESeq2) | Pending | PENDING | PENDING |
+| [bioc/edgeR](https://github.com/bioc/edgeR) | Pending | PENDING | PENDING |
+
+## Motifs and footprinting
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | Pending | PENDING | PENDING |
+| [loosolab/TOBIAS](https://github.com/loosolab/TOBIAS) | [truong128/TOBIAS](https://github.com/truong128/TOBIAS) | EXISTING | PENDING |
+| [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | Pending | PENDING | PENDING |
+
+## Regulatory networks
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [aertslab/scenicplus](https://github.com/aertslab/scenicplus) | Pending | PENDING | PENDING |
+| [buenrostrolab/FigR](https://github.com/buenrostrolab/FigR) | Pending | PENDING | PENDING |
+| [quadbio/Pando](https://github.com/quadbio/Pando) | Pending | PENDING | PENDING |
+| [morris-lab/CellOracle](https://github.com/morris-lab/CellOracle) | Pending | PENDING | PENDING |
+
+## Multiome integration
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [scverse/muon](https://github.com/scverse/muon) | [truong128/muon](https://github.com/truong128/muon) | EXISTING | PENDING |
+| [scverse/scvi-tools](https://github.com/scverse/scvi-tools) | Pending | PENDING | PENDING |
+| [gao-lab/GLUE](https://github.com/gao-lab/GLUE) | Pending | PENDING | PENDING |
+| [epurdom/cobolt](https://github.com/epurdom/cobolt) | Pending | PENDING | PENDING |
+| [bioFAM/MOFA2](https://github.com/bioFAM/MOFA2) | Pending | PENDING | PENDING |
+| [bioFAM/mofapy2](https://github.com/bioFAM/mofapy2) | Pending | PENDING | PENDING |
+| [wukevin/babel](https://github.com/wukevin/babel) | Pending | PENDING | PENDING |
+| [scverse/anndata](https://github.com/scverse/anndata) | Pending | PENDING | PENDING |
+
+## Deep learning
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | Pending | PENDING | PENDING |
+| [calico/scBasset](https://github.com/calico/scBasset) | Pending | PENDING | PENDING |
+| [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | Pending | PENDING | PENDING |
+| [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | Pending | PENDING | PENDING |
+
+## Quality control
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [s-andrews/FastQC](https://github.com/s-andrews/FastQC) | Pending | PENDING | PENDING |
+| [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | Pending | PENDING | PENDING |
+
+## Trajectory
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3) | Pending | PENDING | PENDING |
+| [kstreet13/slingshot](https://github.com/kstreet13/slingshot) | Pending | PENDING | PENDING |
+| [theislab/scvelo](https://github.com/theislab/scvelo) | Pending | PENDING | PENDING |
+
+## Workflow
+
+| Upstream | Personal fork | Status | Topic |
+|---|---|---|---|
+| [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | Pending | PENDING | PENDING |
