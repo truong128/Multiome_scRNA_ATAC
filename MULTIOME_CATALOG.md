@@ -8,23 +8,23 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [10XGenomics/cellranger](https://github.com/10XGenomics/cellranger) | [truong128/cellranger](https://github.com/truong128/cellranger) | EXISTING | PENDING |
-| [10XGenomics/cellranger-atac](https://github.com/10XGenomics/cellranger-atac) | [truong128/cellranger-atac](https://github.com/truong128/cellranger-atac) | EXISTING | PENDING |
-| [alexdobin/STAR](https://github.com/alexdobin/STAR) | [truong128/STAR](https://github.com/truong128/STAR) | EXISTING | PENDING |
+| [10XGenomics/cellranger](https://github.com/10XGenomics/cellranger) | [truong128/cellranger](https://github.com/truong128/cellranger) | EXISTING | ALREADY_ADDED |
+| [10XGenomics/cellranger-atac](https://github.com/10XGenomics/cellranger-atac) | [truong128/cellranger-atac](https://github.com/truong128/cellranger-atac) | EXISTING | ALREADY_ADDED |
+| [alexdobin/STAR](https://github.com/alexdobin/STAR) | [truong128/STAR](https://github.com/truong128/STAR) | EXISTING | ALREADY_ADDED |
 | [haowenz/chromap](https://github.com/haowenz/chromap) | [truong128/chromap](https://github.com/truong128/chromap) | EXISTING | PENDING |
 | [lh3/bwa](https://github.com/lh3/bwa) | [truong128/bwa](https://github.com/truong128/bwa) | EXISTING | PENDING |
 | [samtools/samtools](https://github.com/samtools/samtools) | [truong128/samtools](https://github.com/truong128/samtools) | EXISTING | PENDING |
 | [arq5x/bedtools2](https://github.com/arq5x/bedtools2) | [truong128/bedtools2](https://github.com/truong128/bedtools2) | EXISTING | PENDING |
 | [samtools/htslib](https://github.com/samtools/htslib) | [truong128/htslib](https://github.com/truong128/htslib) | EXISTING | PENDING |
-| [CGATOxford/UMI-tools](https://github.com/CGATOxford/UMI-tools) | Pending | PENDING | PENDING |
+| [CGATOxford/UMI-tools](https://github.com/CGATOxford/UMI-tools) | [truong128/UMI-tools](https://github.com/truong128/UMI-tools) | VERIFIED | PENDING |
 
 ## Single-cell RNA and annotation
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [satijalab/azimuth](https://github.com/satijalab/azimuth) | Pending | PENDING | PENDING |
+| [satijalab/azimuth](https://github.com/satijalab/azimuth) | [truong128/azimuth](https://github.com/truong128/azimuth) | VERIFIED | PENDING |
 | [satijalab/seurat](https://github.com/satijalab/seurat) | [truong128/Seurat_V5](https://github.com/truong128/Seurat_V5) | EXISTING | PENDING |
-| [scverse/scanpy](https://github.com/scverse/scanpy) | Pending | PENDING | PENDING |
+| [scverse/scanpy](https://github.com/scverse/scanpy) | [truong128/scanpy](https://github.com/truong128/scanpy) | VERIFIED | PENDING |
 | [satijalab/sctransform](https://github.com/satijalab/sctransform) | Pending | PENDING | PENDING |
 | [swolock/scrublet](https://github.com/swolock/scrublet) | Pending | PENDING | PENDING |
 | [plger/scDblFinder](https://github.com/plger/scDblFinder) | Pending | PENDING | PENDING |
