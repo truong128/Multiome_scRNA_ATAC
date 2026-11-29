@@ -88,9 +88,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
 | [bowang-lab/scGPT](https://github.com/bowang-lab/scGPT) | [truong128/scGPT](https://github.com/truong128/scGPT) | VERIFIED | ADDED |
-| [calico/scBasset](https://github.com/calico/scBasset) | [truong128/scBasset](https://github.com/truong128/scBasset) | VERIFIED | PENDING |
-| [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | [truong128/chrombpnet](https://github.com/truong128/chrombpnet) | VERIFIED | PENDING |
-| [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | [truong128/deepmind-research](https://github.com/truong128/deepmind-research) | VERIFIED | PENDING |
+| [calico/scBasset](https://github.com/calico/scBasset) | [truong128/scBasset](https://github.com/truong128/scBasset) | VERIFIED | ADDED |
+| [kundajelab/chrombpnet](https://github.com/kundajelab/chrombpnet) | [truong128/chrombpnet](https://github.com/truong128/chrombpnet) | VERIFIED | ADDED |
+| [google-deepmind/deepmind-research](https://github.com/google-deepmind/deepmind-research) | [truong128/deepmind-research](https://github.com/truong128/deepmind-research) | VERIFIED | ADDED |
 
 ## Quality control
 
