@@ -31,14 +31,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | [truong128/SoupX](https://github.com/truong128/SoupX) | VERIFIED | ADDED |
 | [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | [truong128/CellBender](https://github.com/truong128/CellBender) | VERIFIED | ADDED |
 | [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | [truong128/harmony](https://github.com/truong128/harmony) | VERIFIED | ADDED |
-| [scverse/mudata](https://github.com/scverse/mudata) | [truong128/mudata](https://github.com/truong128/mudata) | VERIFIED | PENDING |
+| [scverse/mudata](https://github.com/scverse/mudata) | [truong128/mudata](https://github.com/truong128/mudata) | VERIFIED | ADDED |
 
 ## ATAC and genomic infrastructure
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [stuart-lab/signac](https://github.com/stuart-lab/signac) | [truong128/signac](https://github.com/truong128/signac) | VERIFIED | PENDING |
-| [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | [truong128/ArchR](https://github.com/truong128/ArchR) | VERIFIED | PENDING |
+| [stuart-lab/signac](https://github.com/stuart-lab/signac) | [truong128/signac](https://github.com/truong128/signac) | VERIFIED | ADDED |
+| [GreenleafLab/ArchR](https://github.com/GreenleafLab/ArchR) | [truong128/ArchR](https://github.com/truong128/ArchR) | VERIFIED | ADDED |
 | [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | [truong128/GenomicRanges](https://github.com/truong128/GenomicRanges) | VERIFIED | PENDING |
 | [cran/Matrix](https://github.com/cran/Matrix) | [truong128/Matrix](https://github.com/truong128/Matrix) | VERIFIED | PENDING |
 | [macs3-project/MACS](https://github.com/macs3-project/MACS) | [truong128/MACS](https://github.com/truong128/MACS) | VERIFIED | PENDING |
@@ -50,14 +50,14 @@ Complete tool catalog. Pending entries are not confirmed forks.
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [thelovelab/DESeq2](https://github.com/thelovelab/DESeq2) | Pending | PENDING | PENDING |
-| [bioc/edgeR](https://github.com/bioc/edgeR) | Pending | PENDING | PENDING |
+| [thelovelab/DESeq2](https://github.com/thelovelab/DESeq2) | [truong128/DESeq2](https://github.com/truong128/DESeq2) | VERIFIED | PENDING |
+| [bioc/edgeR](https://github.com/bioc/edgeR) | [truong128/edgeR](https://github.com/truong128/edgeR) | VERIFIED | PENDING |
 
 ## Motifs and footprinting
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | Pending | PENDING | PENDING |
+| [GreenleafLab/chromVAR](https://github.com/GreenleafLab/chromVAR) | [truong128/chromVAR](https://github.com/truong128/chromVAR) | VERIFIED | PENDING |
 | [loosolab/TOBIAS](https://github.com/loosolab/TOBIAS) | [truong128/TOBIAS](https://github.com/truong128/TOBIAS) | EXISTING | PENDING |
 | [CostaLab/reg-gen](https://github.com/CostaLab/reg-gen) | Pending | PENDING | PENDING |
 
