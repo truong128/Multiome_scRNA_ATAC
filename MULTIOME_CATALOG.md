@@ -104,11 +104,11 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
 | [cole-trapnell-lab/monocle3](https://github.com/cole-trapnell-lab/monocle3) | [truong128/monocle3](https://github.com/truong128/monocle3) | VERIFIED | ADDED |
-| [kstreet13/slingshot](https://github.com/kstreet13/slingshot) | [truong128/slingshot](https://github.com/truong128/slingshot) | VERIFIED | PENDING |
-| [theislab/scvelo](https://github.com/theislab/scvelo) | [truong128/scvelo](https://github.com/truong128/scvelo) | VERIFIED | PENDING |
+| [kstreet13/slingshot](https://github.com/kstreet13/slingshot) | [truong128/slingshot](https://github.com/truong128/slingshot) | VERIFIED | ADDED |
+| [theislab/scvelo](https://github.com/theislab/scvelo) | [truong128/scvelo](https://github.com/truong128/scvelo) | VERIFIED | ADDED |
 
 ## Workflow
 
 | Upstream | Personal fork | Status | Topic |
 |---|---|---|---|
-| [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | [truong128/nextflow](https://github.com/truong128/nextflow) | VERIFIED | PENDING |
+| [nextflow-io/nextflow](https://github.com/nextflow-io/nextflow) | [truong128/nextflow](https://github.com/truong128/nextflow) | VERIFIED | ADDED |
