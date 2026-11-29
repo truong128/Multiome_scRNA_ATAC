@@ -14,9 +14,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [haowenz/chromap](https://github.com/haowenz/chromap) | [truong128/chromap](https://github.com/truong128/chromap) | EXISTING | ALREADY_ADDED |
 | [lh3/bwa](https://github.com/lh3/bwa) | [truong128/bwa](https://github.com/truong128/bwa) | EXISTING | ALREADY_ADDED |
 | [samtools/samtools](https://github.com/samtools/samtools) | [truong128/samtools](https://github.com/truong128/samtools) | EXISTING | ALREADY_ADDED |
-| [arq5x/bedtools2](https://github.com/arq5x/bedtools2) | [truong128/bedtools2](https://github.com/truong128/bedtools2) | EXISTING | PENDING |
-| [samtools/htslib](https://github.com/samtools/htslib) | [truong128/htslib](https://github.com/truong128/htslib) | EXISTING | PENDING |
-| [CGATOxford/UMI-tools](https://github.com/CGATOxford/UMI-tools) | [truong128/UMI-tools](https://github.com/truong128/UMI-tools) | VERIFIED | PENDING |
+| [arq5x/bedtools2](https://github.com/arq5x/bedtools2) | [truong128/bedtools2](https://github.com/truong128/bedtools2) | EXISTING | ALREADY_ADDED |
+| [samtools/htslib](https://github.com/samtools/htslib) | [truong128/htslib](https://github.com/truong128/htslib) | EXISTING | ALREADY_ADDED |
+| [CGATOxford/UMI-tools](https://github.com/CGATOxford/UMI-tools) | [truong128/UMI-tools](https://github.com/truong128/UMI-tools) | VERIFIED | ADDED |
 
 ## Single-cell RNA and annotation
 
@@ -28,9 +28,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [satijalab/sctransform](https://github.com/satijalab/sctransform) | [truong128/sctransform](https://github.com/truong128/sctransform) | VERIFIED | PENDING |
 | [swolock/scrublet](https://github.com/swolock/scrublet) | [truong128/scrublet](https://github.com/truong128/scrublet) | VERIFIED | PENDING |
 | [plger/scDblFinder](https://github.com/plger/scDblFinder) | [truong128/scDblFinder](https://github.com/truong128/scDblFinder) | VERIFIED | PENDING |
-| [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | Pending | PENDING | PENDING |
-| [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | Pending | PENDING | PENDING |
-| [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | Pending | PENDING | PENDING |
+| [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | [truong128/SoupX](https://github.com/truong128/SoupX) | VERIFIED | PENDING |
+| [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | [truong128/CellBender](https://github.com/truong128/CellBender) | VERIFIED | PENDING |
+| [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | [truong128/harmony](https://github.com/truong128/harmony) | VERIFIED | PENDING |
 | [scverse/mudata](https://github.com/scverse/mudata) | Pending | PENDING | PENDING |
 
 ## ATAC and genomic infrastructure
