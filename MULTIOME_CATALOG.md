@@ -28,9 +28,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [satijalab/sctransform](https://github.com/satijalab/sctransform) | [truong128/sctransform](https://github.com/truong128/sctransform) | VERIFIED | ADDED |
 | [swolock/scrublet](https://github.com/swolock/scrublet) | [truong128/scrublet](https://github.com/truong128/scrublet) | VERIFIED | ADDED |
 | [plger/scDblFinder](https://github.com/plger/scDblFinder) | [truong128/scDblFinder](https://github.com/truong128/scDblFinder) | VERIFIED | ADDED |
-| [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | [truong128/SoupX](https://github.com/truong128/SoupX) | VERIFIED | PENDING |
-| [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | [truong128/CellBender](https://github.com/truong128/CellBender) | VERIFIED | PENDING |
-| [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | [truong128/harmony](https://github.com/truong128/harmony) | VERIFIED | PENDING |
+| [constantAmateur/SoupX](https://github.com/constantAmateur/SoupX) | [truong128/SoupX](https://github.com/truong128/SoupX) | VERIFIED | ADDED |
+| [broadinstitute/CellBender](https://github.com/broadinstitute/CellBender) | [truong128/CellBender](https://github.com/truong128/CellBender) | VERIFIED | ADDED |
+| [immunogenomics/harmony](https://github.com/immunogenomics/harmony) | [truong128/harmony](https://github.com/truong128/harmony) | VERIFIED | ADDED |
 | [scverse/mudata](https://github.com/scverse/mudata) | [truong128/mudata](https://github.com/truong128/mudata) | VERIFIED | PENDING |
 
 ## ATAC and genomic infrastructure
@@ -42,9 +42,9 @@ Complete tool catalog. Pending entries are not confirmed forks.
 | [Bioconductor/GenomicRanges](https://github.com/Bioconductor/GenomicRanges) | [truong128/GenomicRanges](https://github.com/truong128/GenomicRanges) | VERIFIED | PENDING |
 | [cran/Matrix](https://github.com/cran/Matrix) | [truong128/Matrix](https://github.com/truong128/Matrix) | VERIFIED | PENDING |
 | [macs3-project/MACS](https://github.com/macs3-project/MACS) | [truong128/MACS](https://github.com/truong128/MACS) | VERIFIED | PENDING |
-| [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | Pending | PENDING | PENDING |
-| [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | Pending | PENDING | PENDING |
-| [igvteam/igv](https://github.com/igvteam/igv) | Pending | PENDING | PENDING |
+| [kaizhang/SnapATAC2](https://github.com/kaizhang/SnapATAC2) | [truong128/SnapATAC2](https://github.com/truong128/SnapATAC2) | VERIFIED | PENDING |
+| [UcarLab/AMULET](https://github.com/UcarLab/AMULET) | [truong128/AMULET](https://github.com/truong128/AMULET) | VERIFIED | PENDING |
+| [igvteam/igv](https://github.com/igvteam/igv) | [truong128/igv](https://github.com/truong128/igv) | VERIFIED | PENDING |
 
 ## Differential analysis
 
